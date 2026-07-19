@@ -33,6 +33,8 @@ BuildTrack is a full-stack MERN SaaS platform that enables construction companie
 
 **Deployment:** Vercel & Render
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
 **Pranav Kumar Reddy**
+
+GitHub: https://github.com/pranavkumarreddy69
